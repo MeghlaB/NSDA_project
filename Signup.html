@@ -86,39 +86,68 @@
                     <h4 class="mb-4 text-center">Signup</h4>
                 </div>
 
-                <form onsubmit="alert('signup successfully')">
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">First Name</label>
-                        <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                        
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">last Name</label>
-                        <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                        
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Phone</label>
-                        <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                    
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                       
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">User Name</label>
-                        <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                    
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputPassword1" class="form-label">Password</label>
-                        <input type="password" class="form-control" id="exampleInputPassword1">
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary">Submit</button>
-                </form>
+            <form id="signupForm">
+
+    <div class="mb-3">
+        <label class="form-label">First Name</label>
+        <input type="text" class="form-control requred">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label" >Last Name</label>
+        <input type="text" class="form-control "  required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Phone</label>
+        <input type="number" class="form-control">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-control"  required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">User Name</label>
+        <input type="text" class="form-control"  required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control"  required>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">
+        Signup Now
+    </button>
+
+</form>
+
+
+<!-- Toast -->
+<div class="toast-container position-fixed h-50  top-50 start-50 translate-middle">
+
+    <div id="liveToast"
+        class="toast align-items-center text-bg-success border-0 h-100"
+        role="alert">
+
+        <div class="d-flex">
+
+            <div class="toast-body">
+                Signup Successfully Completed!
+            </div>
+
+            <button type="button"
+                class="btn-close btn-close-white me-2 m-auto"
+                data-bs-dismiss="toast">
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
 
             </div>
         </section>
@@ -126,15 +155,130 @@
     </main>
 
 
-    <footer class="bg-success-subtle py-3">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <p class="text-center">Copyright &copy; 2026</p>
+    <!-- Footer -->
+     <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <!-- About Us -->
+            <div class="col-lg-6">
+                <h5 class="text-uppercase mb-4">About Us</h5>
+
+                <div class="row">
+                    <div class="col-6">
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Affiliate Program
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Online Delivery
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Refund and Return Policy
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Blog
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6">
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    EMI Terms
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Privacy Policy
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Contact Us
+                                </a>
+                            </li>
+
+                            <li class="mb-3">
+                                <a href="#" class="text-decoration-none text-secondary">
+                                    Career
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
+
+            <!-- Stay Connected -->
+            <div class="col-lg-6">
+                <h5 class="text-uppercase mb-4">Stay Connected</h5>
+
+                <h6>Star Tech Ltd</h6>
+
+                <p class="text-secondary mb-2">
+                    Head Office: 28 Kazi Nazrul Islam Ave,
+                    Navana Zohura Square, Dhaka 1000
+                </p>
+
+                <p class="mb-1">
+                    <strong>Email:</strong>
+                </p>
+
+                <p class="text-danger">
+                    webteam@startechbd.com
+                </p>
+
+               
+            </div>
+
         </div>
-    </footer>
+
+        <hr class="border-secondary my-4">
+
+        <!-- Bottom Footer -->
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center">
+
+      <p class="text-secondary">
+    © <span id="year"></span> Star Tech Ltd | All rights reserved
+</p>
+
+<p class="text-secondary">
+    Powered By: Star Tech | <span id="time"></span>
+</p>
+
+<script>
+    // Year
+    document.getElementById("year").innerText = new Date().getFullYear();
+
+    // Time
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("time").innerText = now.toLocaleTimeString();
+    }
+
+    updateTime();
+    setInterval(updateTime, 1000);
+</script>
+
+        </div>
+
+    </div>
+</footer>
 
 
     <script src="js/bootstrap.bundle.min.js"></script>
